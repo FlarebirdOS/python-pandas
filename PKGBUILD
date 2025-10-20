@@ -1,6 +1,6 @@
 pkgname=python-pandas
-pkgver=2.3.1
-pkgrel=1
+pkgver=2.3.3
+pkgrel=2
 pkgdesc="High-performance, easy-to-use data structures and data analysis tools for Python"
 arch=('x86_64')
 url="https://pandas.pydata.org/"
@@ -19,7 +19,7 @@ makedepends=(
     'python-versioneer'
 )
 source=(git+ssh://git@github.com/pandas-dev/pandas#tag=v${pkgver})
-sha256sums=(e015ac83d62dd45c1e665772e76dd1cedf38a4f5e08fa1d9af385b2faece41af)
+sha256sums=(f1f3717c1c89eacb247c7f36e460f628cfc7d34e1e38116fee1c9cdd1afdce02)
 
 build() {
     cd ${pkgname#*-}
